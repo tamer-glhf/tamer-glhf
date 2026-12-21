@@ -23,6 +23,14 @@ A swarm of small surface robots that collect floating litter from rivers and lak
 | Sensing and actuation | Ultrasonic sensing, servo mechanism |
 | Simulation | Coverage paths, target selection, fault handling |
 
+## Portfolio
+
+| Project | Status | Links |
+| --- | --- | --- |
+| [SHARK](https://github.com/tamer-glhf/shark-water-robot): swarm of water-cleaning robots | Prototype built, simulation working, water tests planned | [Website](https://tamer-glhf.github.io/shark-water-robot/) · [Code and docs](https://github.com/tamer-glhf/shark-water-robot) |
+
+More projects will be added here as they are documented.
+
 ## How I document projects
 
 Every project states what is built, what is only simulated and what is still planned.
